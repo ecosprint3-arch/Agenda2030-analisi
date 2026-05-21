@@ -1,0 +1,6 @@
+{
+  "name": "Agenda 2030: IT Sostenibile",
+  "description": "Un sito interattivo che esplora il ruolo dell'IT nell'Agenda 2030, concentrandosi sui Green Data Centers (Obiettivo 9) e sulla gestione dell'E-Waste (Obiettivo 12). Richco di interazioni e mini easter egg.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
